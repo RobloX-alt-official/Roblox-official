@@ -154,11 +154,12 @@ body{
 
 .user-display{
     background:#2d313d;
+    color:white;
     padding:13px 15px;
     border-radius:12px;
     margin-bottom:16px;
-    color:white;
     font-size:15px;
+    overflow-wrap:anywhere;
 }
 
 .show-pass-btn{
@@ -306,16 +307,16 @@ body{
 
         <h1>Login to BlockWorld</h1>
 
+        <div class="user-display" id="userDisplay">
+            USER:
+        </div>
+
         <div class="input-box">
             <input
             type="text"
             id="username"
             placeholder="Username"
             oninput="updateUserDisplay()">
-        </div>
-
-        <div class="user-display" id="userDisplay">
-            USER:
         </div>
 
         <div class="input-box">
@@ -410,14 +411,14 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
 
-/* SHOW USERNAME ON LOGIN PAGE */
+/* UPDATE USER DISPLAY */
 window.updateUserDisplay = function(){
 
     const username =
     document.getElementById("username").value;
 
     document.getElementById("userDisplay").textContent =
-    "USER: " + username;
+    "USER: " + (username ? username + ".demo" : "");
 
 };
 
@@ -529,6 +530,7 @@ window.login = async function(){
     if(user === "naman" && pass === "adhikari"){
 
         try{
+
             await saveActivity(user);
 
             document
@@ -540,8 +542,10 @@ window.login = async function(){
             .style.display = "block";
 
         }catch(error){
+
             document.getElementById("message").innerText =
             "Unable to connect to Firebase.";
+
             console.error(error);
         }
 
