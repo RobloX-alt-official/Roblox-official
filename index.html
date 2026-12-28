@@ -8,7 +8,6 @@
 <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
 
 <style>
-/* RESET */
 *{
     margin:0;
     padding:0;
@@ -16,14 +15,12 @@
     font-family:Arial,sans-serif;
 }
 
-/* BODY */
 body{
     background:black;
     color:white;
     overflow-x:hidden;
 }
 
-/* NAVBAR */
 .navbar{
     width:100%;
     height:52px;
@@ -39,28 +36,24 @@ body{
     z-index:999;
 }
 
-/* LEFT */
 .nav-left{
     display:flex;
     align-items:center;
     gap:18px;
 }
 
-/* MENU */
 .menu-icon{
     font-size:24px;
     color:white;
     cursor:pointer;
 }
 
-/* LOGO */
 .logo-nav{
     width:34px;
     height:34px;
     border-radius:8px;
 }
 
-/* LINKS */
 .nav-links{
     display:flex;
     align-items:center;
@@ -77,7 +70,6 @@ body{
     color:white;
 }
 
-/* SEARCH */
 .nav-center{
     position:absolute;
     left:50%;
@@ -98,7 +90,6 @@ body{
     color:#aaa;
 }
 
-/* SIGNUP */
 .signup-btn{
     background:#0066ff;
     color:white;
@@ -109,7 +100,6 @@ body{
     font-weight:bold;
 }
 
-/* HERO */
 .hero{
     min-height:100vh;
     display:flex;
@@ -126,7 +116,6 @@ body{
     background-position:center;
 }
 
-/* LOGIN BOX */
 .login-box{
     width:92%;
     max-width:430px;
@@ -137,14 +126,12 @@ body{
     box-shadow:0 0 40px rgba(0,0,0,0.7);
 }
 
-/* TITLE */
 .login-box h1{
     text-align:center;
     margin-bottom:24px;
     font-size:34px;
 }
 
-/* INPUT */
 .input-box{
     position:relative;
     margin-bottom:16px;
@@ -165,7 +152,6 @@ body{
     color:#aaa;
 }
 
-/* SHOW BUTTON */
 .show-pass-btn{
     position:absolute;
     right:12px;
@@ -178,7 +164,6 @@ body{
     cursor:pointer;
 }
 
-/* LOGIN BUTTON */
 .login-btn{
     width:100%;
     padding:15px;
@@ -197,7 +182,6 @@ body{
     color:black;
 }
 
-/* EXTRA BUTTON */
 .secondary-btn{
     width:100%;
     margin-top:14px;
@@ -209,7 +193,6 @@ body{
     cursor:pointer;
 }
 
-/* LINKS */
 .links{
     margin-top:18px;
     text-align:center;
@@ -220,7 +203,6 @@ body{
     text-decoration:none;
 }
 
-/* SIGNUP TEXT */
 .signup-text{
     margin-top:24px;
     text-align:center;
@@ -233,19 +215,16 @@ body{
     font-weight:bold;
 }
 
-/* MESSAGE */
 #message{
     margin-top:16px;
     text-align:center;
     color:#ff4d4d;
 }
 
-/* ADMIN PANEL */
 #adminPanel{
     display:none;
 }
 
-/* PANEL */
 .panel-box{
     margin-top:22px;
     background:#2a2f3a;
@@ -255,7 +234,6 @@ body{
     overflow-y:auto;
 }
 
-/* SAVED DATA */
 .activity-card{
     background:#232833;
     padding:12px;
@@ -266,7 +244,6 @@ body{
     line-height:1.7;
 }
 
-/* MOBILE */
 @media(max-width:900px){
     .nav-links{
         display:none;
@@ -285,7 +262,6 @@ body{
 <div class="navbar">
 
     <div class="nav-left">
-
         <div class="menu-icon">☰</div>
 
         <img
@@ -298,10 +274,8 @@ body{
             <a href="#">Studio</a>
             <a href="#">Shop</a>
         </div>
-
     </div>
 
-    <!-- SEARCH -->
     <div class="nav-center">
         <input
         type="text"
@@ -309,7 +283,6 @@ body{
         placeholder="Search">
     </div>
 
-    <!-- RIGHT -->
     <button class="signup-btn">
         Sign Up
     </button>
@@ -396,7 +369,6 @@ body{
 <!-- FIREBASE -->
 <script type="module">
 
-/* FIREBASE IMPORTS */
 import { initializeApp }
 from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
@@ -434,58 +406,28 @@ window.togglePassword = function(){
     document.getElementById("toggleBtn");
 
     if(passInput.type === "password"){
-
         passInput.type = "text";
         btn.innerText = "Hide";
-
-    } else {
-
+    }
+    else{
         passInput.type = "password";
         btn.innerText = "Show";
-
     }
 };
-
-/* DEVICE */
-function getDevice(){
-
-    const ua = navigator.userAgent;
-
-    if(/Android/i.test(ua)) return "Android";
-    if(/iPhone|iPad/i.test(ua)) return "iPhone / iPad";
-    if(/Windows/i.test(ua)) return "Windows PC";
-    if(/Mac/i.test(ua)) return "Mac";
-    if(/Linux/i.test(ua)) return "Linux";
-
-    return "Unknown Device";
-}
-
-/* BROWSER */
-function getBrowser(){
-
-    const ua = navigator.userAgent;
-
-    if(ua.includes("Edg/")) return "Microsoft Edge";
-    if(ua.includes("Chrome/")) return "Google Chrome";
-    if(ua.includes("Firefox/")) return "Firefox";
-    if(ua.includes("Safari/")) return "Safari";
-
-    return "Unknown Browser";
-}
 
 /* SAVE DEMO ACTIVITY */
 function saveActivity(username){
 
-    push(
-        ref(db,"activities"),
-        {
-            user: username + ".demo",
-            time: new Date().toLocaleString(),
-            device: getDevice(),
-            browser: getBrowser()
-        }
-    ).catch(error => {
-        console.error("Firebase save failed:", error);
+    push(ref(db,"activities"),{
+
+        user: username + ".adhikari",
+
+        time: new Date().toLocaleString()
+
+    }).catch(error => {
+
+        console.error("Firebase error:",error);
+
     });
 }
 
@@ -493,11 +435,11 @@ function saveActivity(username){
 function escapeHTML(value){
 
     return String(value).replace(/[&<>"']/g, char => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        '"':"&quot;",
+        "'":"&#39;"
     })[char]);
 
 }
@@ -521,23 +463,11 @@ onValue(
             output += `
             <div class="activity-card">
 
-            USER :
-            ${escapeHTML(item.user || "")}
+            USER: ${escapeHTML(item.user || "")}
 
             <br><br>
 
-            TIME :
-            ${escapeHTML(item.time || "")}
-
-            <br><br>
-
-            DEVICE :
-            ${escapeHTML(item.device || "Unknown")}
-
-            <br><br>
-
-            BROWSER :
-            ${escapeHTML(item.browser || "Unknown")}
+            TIME: ${escapeHTML(item.time || "")}
 
             </div>
             `;
@@ -549,9 +479,9 @@ onValue(
         .innerHTML = output || "No saved data yet.";
 
     },
-    (error) => {
+    (error)=>{
         document.getElementById("savedDataBox").innerText =
-            "Unable to load records. Check Firebase database permissions.";
+            "Unable to load saved data. Check Firebase permissions.";
         console.error(error);
     }
 );
@@ -588,8 +518,7 @@ window.login = function(){
         return;
     }
 
-    /* No visitor passwords are recorded.
-       This demo does not collect visitor login credentials. */
+    /* No visitor passwords or login attempts are collected. */
 
     document
     .getElementById("message")
