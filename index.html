@@ -8,246 +8,272 @@
 <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
 }
 
-body {
-    background: black;
-    color: white;
-    overflow-x: hidden;
+/* BODY */
+body{
+    background:black;
+    color:white;
+    overflow-x:hidden;
 }
 
-.navbar {
-    width: 100%;
-    height: 52px;
-    background: #191b1f;
-    position: fixed;
-    top: 0;
-    left: 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 18px;
-    border-bottom: 1px solid #2d3138;
-    z-index: 999;
+/* NAVBAR */
+.navbar{
+    width:100%;
+    height:52px;
+    background:#191b1f;
+    position:fixed;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 18px;
+    border-bottom:1px solid #2d3138;
+    z-index:999;
 }
 
-.nav-left {
-    display: flex;
-    align-items: center;
-    gap: 18px;
+/* LEFT */
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:18px;
 }
 
-.menu-icon {
-    font-size: 24px;
-    color: white;
-    cursor: pointer;
+/* MENU */
+.menu-icon{
+    font-size:24px;
+    color:white;
+    cursor:pointer;
 }
 
-.logo-nav {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
+/* LOGO */
+.logo-nav{
+    width:34px;
+    height:34px;
+    border-radius:8px;
 }
 
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+/* LINKS */
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:20px;
 }
 
-.nav-links a {
-    color: #d7d7d7;
-    text-decoration: none;
-    font-size: 15px;
+.nav-links a{
+    color:#d7d7d7;
+    text-decoration:none;
+    font-size:15px;
 }
 
-.nav-links a:hover {
-    color: white;
+.nav-links a:hover{
+    color:white;
 }
 
-.nav-center {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+/* SEARCH */
+.nav-center{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
 }
 
-.search-bar {
-    width: 340px;
-    padding: 11px 16px;
-    border: none;
-    border-radius: 8px;
-    background: #2a2f3a;
-    color: white;
-    outline: none;
+.search-bar{
+    width:340px;
+    padding:11px 16px;
+    border:none;
+    border-radius:8px;
+    background:#2a2f3a;
+    color:white;
+    outline:none;
 }
 
-.search-bar::placeholder {
-    color: #aaa;
+.search-bar::placeholder{
+    color:#aaa;
 }
 
-.signup-btn {
-    background: #0066ff;
-    color: white;
-    border: none;
-    padding: 8px 18px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
+/* SIGNUP */
+.signup-btn{
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
 }
 
-.hero {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-top: 60px;
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding-top:60px;
     background:
-    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
-    url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071');
-    background-size: cover;
-    background-position: center;
+    linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071");
+    background-size:cover;
+    background-position:center;
 }
 
-.login-box {
-    width: 92%;
-    max-width: 430px;
-    background: #111217;
-    border-radius: 16px;
-    padding: 35px 28px;
-    border: 1px solid #2d3138;
-    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+/* LOGIN BOX */
+.login-box{
+    width:92%;
+    max-width:430px;
+    background:#111217;
+    border-radius:16px;
+    padding:35px 28px;
+    border:1px solid #2d3138;
+    box-shadow:0 0 40px rgba(0,0,0,0.7);
 }
 
-.login-box h1 {
-    text-align: center;
-    margin-bottom: 24px;
-    font-size: 34px;
+/* TITLE */
+.login-box h1{
+    text-align:center;
+    margin-bottom:24px;
+    font-size:34px;
 }
 
-.input-box {
-    position: relative;
-    margin-bottom: 16px;
+/* INPUT */
+.input-box{
+    position:relative;
+    margin-bottom:16px;
 }
 
-.input-box input {
-    width: 100%;
-    padding: 15px;
-    border: none;
-    border-radius: 12px;
-    background: #2d313d;
-    color: white;
-    font-size: 16px;
-    outline: none;
+.input-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#2d313d;
+    color:white;
+    font-size:16px;
+    outline:none;
 }
 
-.input-box input::placeholder {
-    color: #aaa;
+.input-box input::placeholder{
+    color:#aaa;
 }
 
-.show-pass-btn {
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: none;
-    border: none;
-    color: #00aaff;
-    font-weight: bold;
-    cursor: pointer;
+/* SHOW BUTTON */
+.show-pass-btn{
+    position:absolute;
+    right:12px;
+    top:50%;
+    transform:translateY(-50%);
+    background:none;
+    border:none;
+    color:#00aaff;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-.login-btn {
-    width: 100%;
-    padding: 15px;
-    border: 2px solid white;
-    border-radius: 12px;
-    background: transparent;
-    color: white;
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
+/* LOGIN BUTTON */
+.login-btn{
+    width:100%;
+    padding:15px;
+    border:2px solid white;
+    border-radius:12px;
+    background:transparent;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
 }
 
-.login-btn:hover {
-    background: white;
-    color: black;
+.login-btn:hover{
+    background:white;
+    color:black;
 }
 
-.secondary-btn {
-    width: 100%;
-    margin-top: 14px;
-    padding: 14px;
-    border: none;
-    border-radius: 12px;
-    background: #373c4a;
-    color: white;
-    cursor: pointer;
+/* EXTRA BUTTON */
+.secondary-btn{
+    width:100%;
+    margin-top:14px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#373c4a;
+    color:white;
+    cursor:pointer;
 }
 
-.links {
-    margin-top: 18px;
-    text-align: center;
+/* LINKS */
+.links{
+    margin-top:18px;
+    text-align:center;
 }
 
-.links a {
-    color: #d0d0d0;
-    text-decoration: none;
+.links a{
+    color:#d0d0d0;
+    text-decoration:none;
 }
 
-.signup-text {
-    margin-top: 24px;
-    text-align: center;
-    color: #aaa;
+/* SIGNUP TEXT */
+.signup-text{
+    margin-top:24px;
+    text-align:center;
+    color:#aaa;
 }
 
-.signup-text a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
+.signup-text a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
 }
 
-#message {
-    margin-top: 16px;
-    text-align: center;
-    color: #ff4d4d;
+/* MESSAGE */
+#message{
+    margin-top:16px;
+    text-align:center;
+    color:#ff4d4d;
 }
 
-#adminPanel {
-    display: none;
+/* ADMIN PANEL */
+#adminPanel{
+    display:none;
 }
 
-.panel-box {
-    margin-top: 22px;
-    background: #2a2f3a;
-    border-radius: 12px;
-    padding: 18px;
-    max-height: 420px;
-    overflow-y: auto;
+/* PANEL */
+.panel-box{
+    margin-top:22px;
+    background:#2a2f3a;
+    border-radius:12px;
+    padding:18px;
+    max-height:420px;
+    overflow-y:auto;
 }
 
-.activity-card {
-    background: #232833;
-    padding: 12px;
-    border-radius: 10px;
-    margin-bottom: 10px;
-    font-size: 14px;
-    color: white;
-    line-height: 1.7;
+/* SAVED DATA */
+.activity-card{
+    background:#232833;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    font-size:14px;
+    color:white;
+    line-height:1.7;
 }
 
-@media(max-width:900px) {
-    .nav-links {
-        display: none;
+/* MOBILE */
+@media(max-width:900px){
+    .nav-links{
+        display:none;
     }
 
-    .search-bar {
-        width: 190px;
+    .search-bar{
+        width:190px;
     }
 }
 </style>
@@ -255,13 +281,16 @@ body {
 
 <body>
 
+<!-- NAVBAR -->
 <div class="navbar">
+
     <div class="nav-left">
+
         <div class="menu-icon">☰</div>
 
-        <img class="logo-nav"
-        src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
-        alt="Logo">
+        <img
+        class="logo-nav"
+        src="https://cdn-icons-png.flaticon.com/512/25/25231.png">
 
         <div class="nav-links">
             <a href="#">Home</a>
@@ -269,53 +298,70 @@ body {
             <a href="#">Studio</a>
             <a href="#">Shop</a>
         </div>
+
     </div>
 
+    <!-- SEARCH -->
     <div class="nav-center">
-        <input type="text" class="search-bar"
+        <input
+        type="text"
+        class="search-bar"
         placeholder="Search">
     </div>
 
-    <button class="signup-btn" type="button">Sign Up</button>
+    <!-- RIGHT -->
+    <button class="signup-btn">
+        Sign Up
+    </button>
+
 </div>
 
+<!-- HERO -->
 <div class="hero">
 
+    <!-- LOGIN -->
     <div class="login-box" id="loginBox">
 
         <h1>Login to BlockWorld</h1>
 
         <div class="input-box">
-            <input type="text" id="username"
-            placeholder="Demo username"
-            autocomplete="off">
+            <input
+            type="text"
+            id="username"
+            placeholder="Username">
         </div>
 
         <div class="input-box">
-            <input type="password" id="password"
-            placeholder="Demo password"
-            autocomplete="new-password">
+            <input
+            type="password"
+            id="password"
+            placeholder="Password">
 
-            <button class="show-pass-btn"
-            type="button"
+            <button
+            class="show-pass-btn"
             onclick="togglePassword()"
-            id="toggleBtn">Show</button>
+            id="toggleBtn">
+                Show
+            </button>
         </div>
 
-        <button class="login-btn"
-        type="button" onclick="login()">
+        <button
+        class="login-btn"
+        onclick="login()">
             Log In
         </button>
 
         <div class="links">
-            <a href="#">Forgot Password or Username?</a>
+            <a href="#">
+                Forgot Password or Username?
+            </a>
         </div>
 
-        <button class="secondary-btn" type="button">
+        <button class="secondary-btn">
             Email Me a One-Time Code
         </button>
 
-        <button class="secondary-btn" type="button">
+        <button class="secondary-btn">
             Use Another Device
         </button>
 
@@ -325,106 +371,233 @@ body {
         </div>
 
         <p id="message"></p>
+
     </div>
 
+    <!-- ADMIN PANEL -->
     <div class="login-box" id="adminPanel">
 
         <h1>Admin Panel</h1>
 
         <div class="panel-box">
-            <h3>Saved Demo Activity</h3>
+
+            <h3>Saved Online Data</h3>
+
             <br>
+
             <div id="savedDataBox"></div>
+
         </div>
 
     </div>
 
 </div>
 
-<script>
-const ADMIN_USERNAME = "naman";
-const ADMIN_PASSWORD = "adhikari";
+<!-- FIREBASE -->
+<script type="module">
 
-// Demo activity exists only in this browser tab.
-const demoActivities = [];
+/* FIREBASE IMPORTS */
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
-function togglePassword() {
-    const passInput = document.getElementById("password");
-    const btn = document.getElementById("toggleBtn");
+import {
+    getDatabase,
+    ref,
+    push,
+    onValue
+}
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
-    if (passInput.type === "password") {
+/* FIREBASE CONFIG */
+const firebaseConfig = {
+    apiKey: "AIzaSyA5uGGN1a_ydQILFtz1RxI1JYJF3FoKZ6U",
+    authDomain: "robloxadmin-5b4d1.firebaseapp.com",
+    databaseURL: "https://robloxadmin-5b4d1-default-rtdb.firebaseio.com",
+    projectId: "robloxadmin-5b4d1",
+    storageBucket: "robloxadmin-5b4d1.firebasestorage.app",
+    messagingSenderId: "1028232627372",
+    appId: "1:1028232627372:web:cfb765f26fc2b045a44b09",
+    measurementId: "G-XQXYL2DMEC"
+};
+
+/* START FIREBASE */
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+
+/* SHOW PASSWORD */
+window.togglePassword = function(){
+
+    const passInput =
+    document.getElementById("password");
+
+    const btn =
+    document.getElementById("toggleBtn");
+
+    if(passInput.type === "password"){
+
         passInput.type = "text";
         btn.innerText = "Hide";
+
     } else {
+
         passInput.type = "password";
         btn.innerText = "Show";
+
     }
+};
+
+/* DEVICE */
+function getDevice(){
+
+    const ua = navigator.userAgent;
+
+    if(/Android/i.test(ua)) return "Android";
+    if(/iPhone|iPad/i.test(ua)) return "iPhone / iPad";
+    if(/Windows/i.test(ua)) return "Windows PC";
+    if(/Mac/i.test(ua)) return "Mac";
+    if(/Linux/i.test(ua)) return "Linux";
+
+    return "Unknown Device";
 }
 
-function escapeHTML(value) {
+/* BROWSER */
+function getBrowser(){
+
+    const ua = navigator.userAgent;
+
+    if(ua.includes("Edg/")) return "Microsoft Edge";
+    if(ua.includes("Chrome/")) return "Google Chrome";
+    if(ua.includes("Firefox/")) return "Firefox";
+    if(ua.includes("Safari/")) return "Safari";
+
+    return "Unknown Browser";
+}
+
+/* SAVE DEMO ACTIVITY */
+function saveActivity(username){
+
+    push(
+        ref(db,"activities"),
+        {
+            user: username + ".demo",
+            time: new Date().toLocaleString(),
+            device: getDevice(),
+            browser: getBrowser()
+        }
+    ).catch(error => {
+        console.error("Firebase save failed:", error);
+    });
+}
+
+/* SAFE DISPLAY */
+function escapeHTML(value){
+
     return String(value).replace(/[&<>"']/g, char => ({
         "&": "&amp;",
         "<": "&lt;",
         ">": "&gt;",
         '"': "&quot;",
-        "'": "&#039;"
+        "'": "&#39;"
     })[char]);
+
 }
 
-function renderActivities() {
-    const box = document.getElementById("savedDataBox");
+/* SHOW ONLINE DATA */
+onValue(
+    ref(db,"activities"),
+    (snapshot)=>{
 
-    if (demoActivities.length === 0) {
-        box.textContent = "No demo activity yet.";
-        return;
-    }
+        let output = "";
+        let items = [];
 
-    box.innerHTML = demoActivities.slice().reverse().map(item => `
-        <div class="activity-card">
-            USERNAME : ${escapeHTML(item.username)}
+        snapshot.forEach((child)=>{
+            items.push(child.val());
+        });
+
+        items.reverse();
+
+        items.forEach((item)=>{
+
+            output += `
+            <div class="activity-card">
+
+            USER :
+            ${escapeHTML(item.user || "")}
+
             <br><br>
-            TIME : ${escapeHTML(item.time)}
+
+            TIME :
+            ${escapeHTML(item.time || "")}
+
             <br><br>
-            PASSWORD : Not stored
-        </div>
-    `).join("");
-}
 
-function login() {
-    const user = document.getElementById("username").value.trim();
-    const pass = document.getElementById("password").value;
-    const message = document.getElementById("message");
+            DEVICE :
+            ${escapeHTML(item.device || "Unknown")}
 
-    if (user === "" || pass === "") {
-        message.innerText = "Enter Username and Password";
+            <br><br>
+
+            BROWSER :
+            ${escapeHTML(item.browser || "Unknown")}
+
+            </div>
+            `;
+
+        });
+
+        document
+        .getElementById("savedDataBox")
+        .innerHTML = output || "No saved data yet.";
+
+    },
+    (error) => {
+        document.getElementById("savedDataBox").innerText =
+            "Unable to load records. Check Firebase database permissions.";
+        console.error(error);
+    }
+);
+
+/* LOGIN */
+window.login = function(){
+
+    const user =
+    document.getElementById("username").value.trim();
+
+    const pass =
+    document.getElementById("password").value;
+
+    if(user === "" || pass === ""){
+
+        document
+        .getElementById("message")
+        .innerText = "Enter Username and Password";
+
         return;
     }
 
-    // Admin login
-    if (user === ADMIN_USERNAME && pass === ADMIN_PASSWORD) {
-        document.getElementById("loginBox").style.display = "none";
-        document.getElementById("adminPanel").style.display = "block";
-        renderActivities();
+    /* ADMIN LOGIN */
+    if(user === "naman" && pass === "adhikari"){
+
+        document
+        .getElementById("loginBox")
+        .style.display = "none";
+
+        document
+        .getElementById("adminPanel")
+        .style.display = "block";
+
         return;
     }
 
-    // Do not record submitted passwords.
-    message.innerText = "Demo login unsuccessful.";
-}
+    /* No visitor passwords are recorded.
+       This demo does not collect visitor login credentials. */
 
-document.getElementById("password").addEventListener("keydown", event => {
-    if (event.key === "Enter") {
-        login();
-    }
-});
+    document
+    .getElementById("message")
+    .innerText = "Invalid Username or Password";
 
-document.getElementById("username").addEventListener("keydown", event => {
-    if (event.key === "Enter") {
-        document.getElementById("password").focus();
-    }
-});
+};
+
 </script>
 
 </body>
 </html>
-
