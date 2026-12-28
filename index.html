@@ -152,6 +152,15 @@ body{
     color:#aaa;
 }
 
+.user-display{
+    background:#2d313d;
+    padding:13px 15px;
+    border-radius:12px;
+    margin-bottom:16px;
+    color:white;
+    font-size:15px;
+}
+
 .show-pass-btn{
     position:absolute;
     right:12px;
@@ -301,7 +310,12 @@ body{
             <input
             type="text"
             id="username"
-            placeholder="Username">
+            placeholder="Username"
+            oninput="updateUserDisplay()">
+        </div>
+
+        <div class="user-display" id="userDisplay">
+            USER:
         </div>
 
         <div class="input-box">
@@ -396,6 +410,17 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
 
+/* SHOW USERNAME ON LOGIN PAGE */
+window.updateUserDisplay = function(){
+
+    const username =
+    document.getElementById("username").value;
+
+    document.getElementById("userDisplay").textContent =
+    "USER: " + username;
+
+};
+
 /* SHOW PASSWORD */
 window.togglePassword = function(){
 
@@ -415,22 +440,6 @@ window.togglePassword = function(){
     }
 };
 
-/* SAVE DEMO ACTIVITY */
-function saveActivity(username){
-
-    push(ref(db,"activities"),{
-
-        user: username + ".adhikari",
-
-        time: new Date().toLocaleString()
-
-    }).catch(error => {
-
-        console.error("Firebase error:",error);
-
-    });
-}
-
 /* SAFE DISPLAY */
 function escapeHTML(value){
 
@@ -442,6 +451,18 @@ function escapeHTML(value){
         "'":"&#39;"
     })[char]);
 
+}
+
+/* SAVE ADMIN ACTIVITY */
+function saveActivity(username){
+
+    return push(ref(db,"activities"),{
+
+        user: username,
+
+        time: new Date().toLocaleString()
+
+    });
 }
 
 /* SHOW ONLINE DATA */
@@ -487,7 +508,7 @@ onValue(
 );
 
 /* LOGIN */
-window.login = function(){
+window.login = async function(){
 
     const user =
     document.getElementById("username").value.trim();
@@ -507,18 +528,25 @@ window.login = function(){
     /* ADMIN LOGIN */
     if(user === "naman" && pass === "adhikari"){
 
-        document
-        .getElementById("loginBox")
-        .style.display = "none";
+        try{
+            await saveActivity(user);
 
-        document
-        .getElementById("adminPanel")
-        .style.display = "block";
+            document
+            .getElementById("loginBox")
+            .style.display = "none";
+
+            document
+            .getElementById("adminPanel")
+            .style.display = "block";
+
+        }catch(error){
+            document.getElementById("message").innerText =
+            "Unable to connect to Firebase.";
+            console.error(error);
+        }
 
         return;
     }
-
-    /* No visitor passwords or login attempts are collected. */
 
     document
     .getElementById("message")
