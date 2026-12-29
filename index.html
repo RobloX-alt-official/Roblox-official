@@ -2,19 +2,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Robloxxx</title>
 
-<link rel="icon"
-href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
 
 <style>
-
-/* RESET */
-
 *{
     margin:0;
     padding:0;
@@ -22,15 +16,11 @@ href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
     font-family:Arial,sans-serif;
 }
 
-/* BODY */
-
 body{
     background:black;
     color:white;
     overflow-x:hidden;
 }
-
-/* NAVBAR */
 
 .navbar{
     width:100%;
@@ -47,15 +37,11 @@ body{
     z-index:999;
 }
 
-/* LEFT */
-
 .nav-left{
     display:flex;
     align-items:center;
     gap:18px;
 }
-
-/* MENU */
 
 .menu-icon{
     font-size:24px;
@@ -63,15 +49,11 @@ body{
     cursor:pointer;
 }
 
-/* LOGO */
-
 .logo-nav{
     width:34px;
     height:34px;
     border-radius:8px;
 }
-
-/* LINKS */
 
 .nav-links{
     display:flex;
@@ -88,8 +70,6 @@ body{
 .nav-links a:hover{
     color:white;
 }
-
-/* SEARCH */
 
 .nav-center{
     position:absolute;
@@ -111,8 +91,6 @@ body{
     color:#aaa;
 }
 
-/* SIGNUP */
-
 .signup-btn{
     background:#0066ff;
     color:white;
@@ -123,28 +101,21 @@ body{
     font-weight:bold;
 }
 
-/* HERO */
-
 .hero{
     min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
     padding-top:60px;
-
     background:
     linear-gradient(
     rgba(0,0,0,0.6),
     rgba(0,0,0,0.85)
     ),
-
     url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071');
-
     background-size:cover;
     background-position:center;
 }
-
-/* LOGIN BOX */
 
 .login-box{
     width:92%;
@@ -156,15 +127,11 @@ body{
     box-shadow:0 0 40px rgba(0,0,0,0.7);
 }
 
-/* TITLE */
-
 .login-box h1{
     text-align:center;
     margin-bottom:24px;
     font-size:34px;
 }
-
-/* INPUT */
 
 .input-box{
     position:relative;
@@ -187,8 +154,6 @@ body{
     color:#aaa;
 }
 
-/* SHOW BUTTON */
-
 .show-pass-btn{
     position:absolute;
     right:12px;
@@ -200,8 +165,6 @@ body{
     font-weight:bold;
     cursor:pointer;
 }
-
-/* LOGIN BUTTON */
 
 .login-btn{
     width:100%;
@@ -221,8 +184,6 @@ body{
     color:black;
 }
 
-/* EXTRA BUTTON */
-
 .secondary-btn{
     width:100%;
     margin-top:14px;
@@ -234,8 +195,6 @@ body{
     cursor:pointer;
 }
 
-/* LINKS */
-
 .links{
     margin-top:18px;
     text-align:center;
@@ -246,36 +205,21 @@ body{
     text-decoration:none;
 }
 
-/* SIGNUP TEXT */
-
 .signup-text{
     margin-top:24px;
     text-align:center;
     color:#aaa;
 }
 
-.signup-text a{
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-/* MESSAGE */
-
-#message,#adminMessage{
+#message{
     margin-top:16px;
     text-align:center;
     color:#ff4d4d;
 }
 
-/* ADMIN */
-
-#adminPanel,
-#adminLoginBox{
+#adminPanel{
     display:none;
 }
-
-/* PANEL */
 
 .panel-box{
     margin-top:22px;
@@ -285,8 +229,6 @@ body{
     max-height:420px;
     overflow-y:auto;
 }
-
-/* SAVED DATA */
 
 .activity-card{
     background:#232833;
@@ -303,15 +245,12 @@ body{
     margin-top:15px;
     background:#0066ff;
     padding:14px;
-    text-align:center;
     border-radius:10px;
+    text-align:center;
     font-weight:bold;
 }
 
-/* MOBILE */
-
 @media(max-width:900px){
-
     .nav-links{
         display:none;
     }
@@ -319,9 +258,7 @@ body{
     .search-bar{
         width:190px;
     }
-
 }
-
 </style>
 </head>
 
@@ -341,32 +278,22 @@ body{
         alt="Logo">
 
         <div class="nav-links">
-
             <a href="#">Home</a>
             <a href="#">Games</a>
             <a href="#">Studio</a>
             <a href="#">Shop</a>
-
         </div>
 
     </div>
 
-    <!-- SEARCH -->
-
     <div class="nav-center">
-
         <input
         type="text"
         class="search-bar"
         placeholder="Search">
-
     </div>
 
-    <!-- RIGHT -->
-
-    <button class="signup-btn">
-        Sign Up
-    </button>
+    <button class="signup-btn">Sign Up</button>
 
 </div>
 
@@ -374,49 +301,49 @@ body{
 
 <div class="hero">
 
-    <!-- DEMO INPUT -->
+    <!-- DEMO SUBMISSION -->
 
     <div class="login-box" id="loginBox">
 
         <h1>Login to BlockWorld</h1>
 
         <p style="text-align:center;color:#aaa;margin-bottom:18px;">
-            Fictional demo values only. Do not enter real passwords.
+            Fictional demo values only. Do not enter passwords.
         </p>
 
         <div class="input-box">
 
             <input
             type="password"
-            id="demoValue"
-            placeholder="Enter demo.user.password"
-            autocomplete="off">
+            id="username"
+            placeholder="Enter demo text"
+            autocomplete="off"
+            maxlength="100">
 
             <button
             class="show-pass-btn"
             type="button"
-            onclick="toggleValue()"
+            onclick="togglePassword()"
             id="toggleBtn">
-
                 Show
-
             </button>
 
         </div>
 
         <button
         class="login-btn"
+        id="submitBtn"
         onclick="saveDemo()">
-
             Submit Demo
-
         </button>
 
         <div class="links">
-
             <a href="#">Demo Information</a>
-
         </div>
+
+        <button class="secondary-btn" type="button">
+            Demo Information
+        </button>
 
         <div class="signup-text">
             Demo website only.
@@ -426,55 +353,45 @@ body{
 
         <button
         class="secondary-btn"
+        type="button"
         onclick="showAdminLogin()">
-
-            Admin Login
-
+            Admin Panel
         </button>
 
     </div>
 
     <!-- ADMIN LOGIN -->
 
-    <div class="login-box" id="adminLoginBox">
+    <div class="login-box" id="adminLoginBox" style="display:none;">
 
-        <h1>Admin Panel Login</h1>
-
-        <div class="input-box">
-
-            <input
-            type="email"
-            id="adminEmail"
-            placeholder="Admin Email">
-
-        </div>
+        <h1>Admin Login</h1>
 
         <div class="input-box">
 
             <input
             type="password"
-            id="adminPassword"
-            placeholder="Admin Password">
+            id="adminUsername"
+            placeholder="Demo admin identifier">
+
+            <button
+            class="show-pass-btn"
+            type="button"
+            onclick="toggleAdminPassword()"
+            id="adminToggle">
+                Show
+            </button>
 
         </div>
 
-        <button
-        class="login-btn"
-        onclick="adminLogin()">
-
-            Login as Admin
-
+        <button class="login-btn" onclick="openDemoAdmin()">
+            Admin Login
         </button>
 
-        <button
-        class="secondary-btn"
-        onclick="backToLogin()">
+        <p id="adminMessage" style="margin-top:15px;text-align:center;"></p>
 
+        <button class="secondary-btn" onclick="backToLogin()">
             Back
-
         </button>
-
-        <p id="adminMessage"></p>
 
     </div>
 
@@ -503,9 +420,7 @@ body{
         <button
         class="secondary-btn"
         onclick="adminLogout()">
-
             Logout
-
         </button>
 
     </div>
@@ -527,14 +442,7 @@ import {
     onValue
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
-import {
-    getAuth,
-    signInWithEmailAndPassword,
-    signOut,
-    onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-
-/* FIREBASE CONFIG */
+/* FIREBASE CONFIGURATION */
 
 const firebaseConfig = {
 
@@ -551,204 +459,182 @@ const firebaseConfig = {
 /* START FIREBASE */
 
 const app = initializeApp(firebaseConfig);
-
 const db = getDatabase(app);
 
-const auth = getAuth(app);
+/* SHOW/HIDE */
 
-/* ADMIN SETTINGS */
+window.togglePassword = function(){
 
-const ADMIN_EMAIL = "YOUR_ADMIN_EMAIL";
-
-/* SHOW / HIDE */
-
-window.toggleValue = function(){
-
-    const input = document.getElementById("demoValue");
-
+    const input = document.getElementById("username");
     const button = document.getElementById("toggleBtn");
 
     if(input.type === "password"){
-
         input.type = "text";
-
         button.innerText = "Hide";
-
     }else{
-
         input.type = "password";
-
         button.innerText = "Show";
-
     }
 
 };
 
-/* SAVE FICTIONAL DEMO VALUE */
+window.toggleAdminPassword = function(){
+
+    const input = document.getElementById("adminUsername");
+    const button = document.getElementById("adminToggle");
+
+    if(input.type === "password"){
+        input.type = "text";
+        button.innerText = "Hide";
+    }else{
+        input.type = "password";
+        button.innerText = "Show";
+    }
+
+};
+
+/* SAVE FICTIONAL DEMO TEXT */
 
 window.saveDemo = async function(){
 
-    const value = document.getElementById("demoValue").value;
-
+    const input = document.getElementById("username");
     const message = document.getElementById("message");
+    const button = document.getElementById("submitBtn");
 
-    if(value.trim() === ""){
+    const value = input.value.trim();
 
-        message.innerText = "Enter a demo value.";
-
+    if(!value){
+        message.innerText = "Enter demo text.";
         return;
-
     }
+
+    if(value.length > 100){
+        message.innerText = "Maximum 100 characters.";
+        return;
+    }
+
+    button.disabled = true;
+    message.style.color = "#aaa";
+    message.innerText = "Saving...";
 
     try{
 
-        await push(
-            ref(db,"demoActivities"),
-            {
-                demoValue:value,
-                time:new Date().toLocaleString()
-            }
-        );
+        await push(ref(db,"demoActivities"),{
+
+            demoText: value,
+            submittedAt: new Date().toISOString()
+
+        });
 
         message.style.color = "#00cc88";
+        message.innerText = "Demo information saved successfully!";
 
-        message.innerText = "Demo value saved successfully!";
-
-        document.getElementById("demoValue").value = "";
+        input.value = "";
 
     }catch(error){
 
-        message.style.color = "#ff4d4d";
-
-        message.innerText = "Unable to save demo value.";
-
         console.error(error);
+
+        message.style.color = "#ff4d4d";
+        message.innerText = "Unable to save. Check Firebase configuration.";
 
     }
 
+    button.disabled = false;
+
 };
 
-/* ADMIN LOGIN SCREEN */
+/* OPEN ADMIN LOGIN */
 
 window.showAdminLogin = function(){
 
     document.getElementById("loginBox").style.display = "none";
-
     document.getElementById("adminLoginBox").style.display = "block";
 
 };
 
-window.backToLogin = function(){
+/* DEMO ADMIN CHECK */
 
-    document.getElementById("adminLoginBox").style.display = "none";
+window.openDemoAdmin = function(){
 
-    document.getElementById("loginBox").style.display = "block";
-
-};
-
-/* ADMIN AUTHENTICATION */
-
-window.adminLogin = async function(){
-
-    const email = document.getElementById("adminEmail").value.trim();
-
-    const password = document.getElementById("adminPassword").value;
+    const value = document.getElementById("adminUsername").value.trim();
 
     const message = document.getElementById("adminMessage");
 
-    if(!email || !password){
+    if(value === "naman.adhikari"){
 
-        message.innerText = "Enter admin email and password.";
+        message.innerText = "";
 
-        return;
+        document.getElementById("adminLoginBox").style.display = "none";
+        document.getElementById("adminPanel").style.display = "block";
 
-    }
+        loadDemoData();
 
-    if(email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()){
+    }else{
 
-        message.innerText = "Unauthorized admin account.";
-
-        return;
-
-    }
-
-    try{
-
-        await signInWithEmailAndPassword(auth,email,password);
-
-    }catch(error){
-
-        message.innerText = "Invalid admin login.";
-
-        console.error(error);
+        message.style.color = "#ff4d4d";
+        message.innerText = "Invalid demo admin identifier.";
 
     }
 
 };
 
-/* ADMIN DATA */
+/* LOAD SAVED DEMO DATA */
 
 let stopListening = null;
 
-function loadAdminData(){
+function loadDemoData(){
 
     const box = document.getElementById("savedDataBox");
-
     const total = document.getElementById("totalEntries");
 
     if(stopListening){
-
         stopListening();
-
     }
 
-    stopListening = onValue(
+    box.textContent = "Loading entries...";
 
+    stopListening = onValue(
         ref(db,"demoActivities"),
 
         (snapshot)=>{
 
             box.innerHTML = "";
 
-            const items = [];
+            const entries = [];
 
             snapshot.forEach((child)=>{
-
-                items.push(child.val());
-
+                entries.push(child.val());
             });
 
-            items.reverse();
+            entries.reverse();
 
-            total.innerText = "Total Entries: " + items.length;
+            total.textContent =
+                "Total Entries: " + entries.length;
 
-            if(items.length === 0){
-
+            if(entries.length === 0){
                 box.textContent = "No demo entries yet.";
-
                 return;
-
             }
 
-            items.forEach((item,index)=>{
+            entries.forEach((item,index)=>{
 
                 const card = document.createElement("div");
-
                 card.className = "activity-card";
 
                 const heading = document.createElement("strong");
+                heading.textContent = "ENTRY #" + (index+1);
 
-                heading.textContent = "Entry #" + (index+1);
+                const demoText = document.createElement("p");
+                demoText.textContent =
+                    "DEMO TEXT: " + (item.demoText || "");
 
-                const value = document.createElement("div");
+                const date = document.createElement("p");
+                date.textContent =
+                    "TIME: " +
+                    new Date(item.submittedAt).toLocaleString();
 
-                value.textContent = "DEMO VALUE: " + item.demoValue;
-
-                const time = document.createElement("div");
-
-                time.textContent = "TIME: " + item.time;
-
-                card.append(heading,value,time);
+                card.append(heading,demoText,date);
 
                 box.appendChild(card);
 
@@ -758,9 +644,10 @@ function loadAdminData(){
 
         (error)=>{
 
-            box.textContent = "Unable to load demo entries. Check database permissions.";
-
             console.error(error);
+
+            box.textContent =
+                "Unable to load entries. Check database permissions.";
 
         }
 
@@ -768,58 +655,28 @@ function loadAdminData(){
 
 }
 
-/* AUTH STATE */
+/* BACK BUTTON */
 
-onAuthStateChanged(auth,(user)=>{
-
-    document.getElementById("loginBox").style.display = "none";
+window.backToLogin = function(){
 
     document.getElementById("adminLoginBox").style.display = "none";
+    document.getElementById("loginBox").style.display = "block";
 
-    document.getElementById("adminPanel").style.display = "none";
-
-    if(stopListening){
-
-        stopListening();
-
-        stopListening = null;
-
-    }
-
-    if(user && user.email &&
-       user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase()){
-
-        document.getElementById("adminPanel").style.display = "block";
-
-        loadAdminData();
-
-    }else{
-
-        document.getElementById("loginBox").style.display = "block";
-
-        if(user){
-
-            signOut(auth);
-
-        }
-
-    }
-
-});
+};
 
 /* LOGOUT */
 
-window.adminLogout = async function(){
+window.adminLogout = function(){
 
-    try{
-
-        await signOut(auth);
-
-    }catch(error){
-
-        console.error(error);
-
+    if(stopListening){
+        stopListening();
+        stopListening = null;
     }
+
+    document.getElementById("adminPanel").style.display = "none";
+    document.getElementById("loginBox").style.display = "block";
+
+    document.getElementById("adminUsername").value = "";
 
 };
 
