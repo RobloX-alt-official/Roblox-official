@@ -1,11 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
-
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Robloxxx</title>
 
@@ -13,9 +11,6 @@ content="width=device-width, initial-scale=1.0">
 href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
 
 <style>
-
-/* RESET */
-
 *{
     margin:0;
     padding:0;
@@ -23,425 +18,246 @@ href="https://cdn-icons-png.flaticon.com/512/25/25231.png">
     font-family:Arial,sans-serif;
 }
 
-/* BODY */
-
 body{
     background:black;
     color:white;
     overflow-x:hidden;
 }
 
-/* NAVBAR */
-
 .navbar{
-
     width:100%;
-
     height:52px;
-
     background:#191b1f;
-
     position:fixed;
-
     top:0;
     left:0;
-
     display:flex;
-
     justify-content:space-between;
-
     align-items:center;
-
     padding:0 18px;
-
     border-bottom:1px solid #2d3138;
-
     z-index:999;
 }
 
-/* LEFT */
-
 .nav-left{
-
     display:flex;
-
     align-items:center;
-
     gap:18px;
 }
 
-/* MENU */
-
 .menu-icon{
-
     font-size:24px;
-
     color:white;
-
     cursor:pointer;
 }
 
-/* LOGO */
-
 .logo-nav{
-
     width:34px;
-
     height:34px;
-
     border-radius:8px;
 }
 
-/* LINKS */
-
 .nav-links{
-
     display:flex;
-
     align-items:center;
-
     gap:20px;
 }
 
 .nav-links a{
-
     color:#d7d7d7;
-
     text-decoration:none;
-
     font-size:15px;
 }
 
 .nav-links a:hover{
-
     color:white;
 }
 
-/* SEARCH */
-
 .nav-center{
-
     position:absolute;
-
     left:50%;
-
     transform:translateX(-50%);
 }
 
 .search-bar{
-
     width:340px;
-
     padding:11px 16px;
-
     border:none;
-
     border-radius:8px;
-
     background:#2a2f3a;
-
     color:white;
-
     outline:none;
 }
 
 .search-bar::placeholder{
-
     color:#aaa;
 }
 
-/* SIGNUP */
-
 .signup-btn{
-
     background:#0066ff;
-
     color:white;
-
     border:none;
-
     padding:8px 18px;
-
     border-radius:8px;
-
     cursor:pointer;
-
     font-weight:bold;
 }
 
-/* HERO */
-
 .hero{
-
     min-height:100vh;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     padding-top:60px;
-
     background:
-
     linear-gradient(
     rgba(0,0,0,0.6),
     rgba(0,0,0,0.85)
     ),
-
     url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071');
 
     background-size:cover;
-
     background-position:center;
 }
 
-/* LOGIN BOX */
-
 .login-box{
-
     width:92%;
-
     max-width:430px;
-
     background:#111217;
-
     border-radius:16px;
-
     padding:35px 28px;
-
     border:1px solid #2d3138;
-
     box-shadow:0 0 40px rgba(0,0,0,0.7);
 }
 
-/* TITLE */
-
 .login-box h1{
-
     text-align:center;
-
     margin-bottom:24px;
-
     font-size:34px;
 }
 
-/* INPUT */
-
 .input-box{
-
     position:relative;
-
     margin-bottom:16px;
 }
 
 .input-box input{
-
     width:100%;
-
     padding:15px;
-
+    padding-right:75px;
     border:none;
-
     border-radius:12px;
-
     background:#2d313d;
-
     color:white;
-
     font-size:16px;
-
     outline:none;
 }
 
 .input-box input::placeholder{
-
     color:#aaa;
 }
 
-/* SHOW BUTTON */
-
 .show-pass-btn{
-
     position:absolute;
-
     right:12px;
-
     top:50%;
-
     transform:translateY(-50%);
-
     background:none;
-
     border:none;
-
     color:#00aaff;
-
     font-weight:bold;
-
     cursor:pointer;
 }
 
-/* LOGIN BUTTON */
-
 .login-btn{
-
     width:100%;
-
     padding:15px;
-
     border:2px solid white;
-
     border-radius:12px;
-
     background:transparent;
-
     color:white;
-
     font-size:18px;
-
     font-weight:bold;
-
     cursor:pointer;
-
     transition:0.3s;
 }
 
 .login-btn:hover{
-
     background:white;
-
     color:black;
 }
 
-/* EXTRA BUTTON */
-
 .secondary-btn{
-
     width:100%;
-
     margin-top:14px;
-
     padding:14px;
-
     border:none;
-
     border-radius:12px;
-
     background:#373c4a;
-
     color:white;
-
     cursor:pointer;
 }
 
-/* LINKS */
-
 .links{
-
     margin-top:18px;
-
     text-align:center;
 }
 
 .links a{
-
     color:#d0d0d0;
-
     text-decoration:none;
 }
 
-/* SIGNUP TEXT */
-
 .signup-text{
-
     margin-top:24px;
-
     text-align:center;
-
     color:#aaa;
 }
 
 .signup-text a{
-
     color:white;
-
     text-decoration:none;
-
     font-weight:bold;
 }
 
-/* MESSAGE */
-
 #message{
-
     margin-top:16px;
-
     text-align:center;
-
     color:#ff4d4d;
 }
 
-/* ADMIN PANEL */
-
 #adminPanel{
-
     display:none;
 }
 
-/* PANEL */
-
 .panel-box{
-
     margin-top:22px;
-
     background:#2a2f3a;
-
     border-radius:12px;
-
     padding:18px;
-
     max-height:420px;
-
     overflow-y:auto;
 }
 
-/* SAVED DATA */
-
 .activity-card{
-
     background:#232833;
-
     padding:12px;
-
     border-radius:10px;
-
     margin-bottom:10px;
-
     font-size:14px;
-
     color:white;
-
     line-height:1.7;
 }
 
-/* MOBILE */
-
 @media(max-width:900px){
-
     .nav-links{
-
         display:none;
     }
 
     .search-bar{
-
         width:190px;
     }
-
 }
-
 </style>
 </head>
 
@@ -453,47 +269,31 @@ body{
 
     <div class="nav-left">
 
-        <div class="menu-icon">
-
-            ☰
-
-        </div>
+        <div class="menu-icon">☰</div>
 
         <img
         class="logo-nav"
-        src="https://cdn-icons-png.flaticon.com/512/25/25231.png">
+        src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
+        alt="Logo">
 
         <div class="nav-links">
-
             <a href="#">Home</a>
-
             <a href="#">Games</a>
-
             <a href="#">Studio</a>
-
             <a href="#">Shop</a>
-
         </div>
 
     </div>
 
-    <!-- SEARCH -->
-
     <div class="nav-center">
-
         <input
         type="text"
         class="search-bar"
         placeholder="Search">
-
     </div>
 
-    <!-- RIGHT -->
-
     <button class="signup-btn">
-
         Sign Up
-
     </button>
 
 </div>
@@ -508,85 +308,44 @@ body{
 
         <h1>Login to BlockWorld</h1>
 
-        <!-- USERNAME -->
+        <p style="text-align:center;color:#aaa;margin-bottom:18px;">
+             username only — do not enter passwords.
+        </p>
 
-        <div class="input-box">
-
-            <input
-            type="text"
-            id="username"
-            placeholder="Username">
-
-        </div>
-
-        <!-- PASSWORD -->
+        <!-- USERNAME FIELD -->
 
         <div class="input-box">
 
             <input
             type="password"
-            id="password"
-            placeholder="Password">
+            id="username"
+            placeholder="Username: Enter user.name"
+            autocomplete="off">
 
             <button
             class="show-pass-btn"
-            onclick="togglePassword()"
+            type="button"
+            onclick="toggleUsername()"
             id="toggleBtn">
-
-            Show
-
+                Show
             </button>
 
         </div>
 
-        <!-- LOGIN -->
+        <!-- LOGIN BUTTON -->
 
         <button
         class="login-btn"
         onclick="login()">
-
-        Log In
-
+            Submit  Username
         </button>
-
-        <!-- LINKS -->
 
         <div class="links">
-
-            <a href="#">
-
-                Forgot Password or Username?
-
-            </a>
-
+            <a href="#"> Information</a>
         </div>
 
-        <!-- EXTRA -->
-
-        <button class="secondary-btn">
-
-            Email Me a One-Time Code
-
-        </button>
-
-        <button class="secondary-btn">
-
-            Use Another Device
-
-        </button>
-
-        <!-- SIGNUP -->
-
         <div class="signup-text">
-
-            Don't have an account?
-
-            <a href="#">
-
-                Sign Up
-
-            </a>
-
+               website only.
         </div>
 
         <p id="message"></p>
@@ -601,7 +360,7 @@ body{
 
         <div class="panel-box">
 
-            <h3>Saved Online Data</h3>
+            <h3>Saved Usernames</h3>
 
             <br>
 
@@ -617,196 +376,156 @@ body{
 
 <script type="module">
 
-/* FIREBASE IMPORTS */
-
-import { initializeApp }
-
-from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {
+    initializeApp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
 import {
-
     getDatabase,
-
     ref,
-
     push,
-
     onValue
-
-}
-
-from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
 /* FIREBASE CONFIG */
 
 const firebaseConfig = {
 
-  apiKey: "AIzaSyA5uGGN1a_ydQILFtz1RxI1JYJF3FoKZ6U",
-
-  authDomain: "robloxadmin-5b4d1.firebaseapp.com",
-
-  databaseURL: "https://robloxadmin-5b4d1-default-rtdb.firebaseio.com",
-
-  projectId: "robloxadmin-5b4d1",
-
-  storageBucket: "robloxadmin-5b4d1.firebasestorage.app",
-
-  messagingSenderId: "1028232627372",
-
-  appId: "1:1028232627372:web:cfb765f26fc2b045a44b09",
-
-  measurementId: "G-XQXYL2DMEC"
+    apiKey: "YOUR_FIREBASE_API_KEY",
+    authDomain: "YOUR_FIREBASE_AUTH_DOMAIN",
+    databaseURL: "YOUR_FIREBASE_DATABASE_URL",
+    projectId: "YOUR_FIREBASE_PROJECT_ID",
+    storageBucket: "YOUR_FIREBASE_STORAGE_BUCKET",
+    messagingSenderId: "YOUR_SENDER_ID",
+    appId: "YOUR_FIREBASE_APP_ID"
 
 };
 
 /* START FIREBASE */
 
 const app = initializeApp(firebaseConfig);
-
 const db = getDatabase(app);
 
-/* SHOW PASSWORD */
+/* SHOW / HIDE USERNAME */
 
-window.togglePassword = function(){
+window.toggleUsername = function(){
 
-    const passInput =
-    document.getElementById("password");
+    const input = document.getElementById("username");
+    const btn = document.getElementById("toggleBtn");
 
-    const btn =
-    document.getElementById("toggleBtn");
+    if(input.type === "password"){
 
-    if(passInput.type === "password"){
-
-        passInput.type = "text";
-
+        input.type = "text";
         btn.innerText = "Hide";
 
-    }
+    } else {
 
-    else{
-
-        passInput.type = "password";
-
+        input.type = "password";
         btn.innerText = "Show";
 
     }
 
 };
 
-/* SAVE DATA */
+/* SAVE USERNAME */
 
-window.saveActivity = function(username){
+window.saveActivity = async function(username){
 
-    push(
-
-        ref(db,"activities"),
-
+    return push(
+        ref(db, "Activities"),
         {
-
-            username:username,
-
-            time:new Date().toLocaleString()
-
+            username: username,
+            time: new Date().toLocaleString()
         }
-
     );
 
 };
 
-/* SHOW ONLINE DATA */
+/* DISPLAY SAVED USERNAMES */
 
 onValue(
-
-    ref(db,"activities"),
+    ref(db, "Activities"),
 
     (snapshot)=>{
 
         let output = "";
-
         let items = [];
 
         snapshot.forEach((child)=>{
-
             items.push(child.val());
-
         });
 
         items.reverse();
 
         items.forEach((item)=>{
 
-            output += `
+            const card = document.createElement("div");
+            card.className = "activity-card";
 
-            <div class="activity-card">
+            const usernameLabel = document.createElement("strong");
+            usernameLabel.textContent = "USERNAME: ";
 
-            USERNAME :
-            ${item.username}
+            const usernameValue = document.createElement("span");
+            usernameValue.textContent = item.username;
 
-            <br><br>
+            const timeLabel = document.createElement("strong");
+            timeLabel.textContent = "TIME: ";
 
-            TIME :
-            ${item.time}
+            const timeValue = document.createElement("span");
+            timeValue.textContent = item.time;
 
-            </div>
+            card.append(
+                usernameLabel,
+                usernameValue,
+                document.createElement("br"),
+                document.createElement("br"),
+                timeLabel,
+                timeValue
+            );
 
-            `;
+            document.getElementById("savedDataBox").appendChild(card);
 
         });
 
-        document
-        .getElementById("savedDataBox")
-        .innerHTML = output;
+        if(items.length === 0){
+            document.getElementById("savedDataBox").textContent =
+                "No  usernames saved yet.";
+        }
 
     }
 
 );
 
-/* LOGIN */
+/* SUBMIT USERNAME */
 
-window.login = function(){
+window.login = async function(){
 
-    const user =
-    document.getElementById("username").value;
+    const user = document.getElementById("username").value;
 
-    const pass =
-    document.getElementById("password").value;
+    const message = document.getElementById("message");
 
-    if(user === "" || pass === ""){
+    if(user.trim() === ""){
 
-        document
-        .getElementById("message")
-        .innerText =
-        "Enter Username and Password";
-
+        message.innerText = "Enter a username";
         return;
 
     }
 
-    /* SAVE USERNAME */
+    try{
 
-    saveActivity(user);
+        await saveActivity(user);
 
-    /* ADMIN LOGIN */
+        message.style.color = "#00cc88";
+        message.innerText = " username saved successfully!";
 
-    if(user === "naman"
-    && pass === "adhikari"){
+        document.getElementById("username").value = "";
 
-        document
-        .getElementById("loginBox")
-        .style.display = "none";
+    } catch(error){
 
-        document
-        .getElementById("adminPanel")
-        .style.display = "block";
+        message.style.color = "#ff4d4d";
+        message.innerText = "Could not save username.";
 
-    }
-
-    else{
-
-        document
-        .getElementById("message")
-        .innerText =
-        "Invalid Username or Password";
+        console.error(error);
 
     }
 
