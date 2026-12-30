@@ -7,7 +7,7 @@
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
 
-<title>fokblox</title>
+<title>Roblox</title>
 
 <link rel="icon"
 href="https://www.roblox.com/favicon.ico">
@@ -638,393 +638,59 @@ body{
 
 </div>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BlockWorld</title>
-<link rel="icon" href="https://www.roblox.com/favicon.ico">
-
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-}
-body{
-    background:black;
-    color:white;
-    overflow-x:hidden;
-}
-.navbar{
-    width:100%;
-    height:52px;
-    background:#191b1f;
-    position:fixed;
-    top:0;
-    left:0;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:0 18px;
-    border-bottom:1px solid #2d3138;
-    z-index:999;
-}
-.nav-left{
-    display:flex;
-    align-items:center;
-    gap:18px;
-}
-.menu-icon{
-    font-size:24px;
-    color:white;
-    cursor:pointer;
-}
-.logo-nav{
-    width:90px;
-    height:30px;
-    object-fit:contain;
-}
-.nav-links{
-    display:flex;
-    align-items:center;
-    gap:20px;
-}
-.nav-links a{
-    color:#d7d7d7;
-    text-decoration:none;
-    font-size:15px;
-}
-.nav-links a:hover{
-    color:white;
-}
-.nav-center{
-    position:absolute;
-    left:50%;
-    transform:translateX(-50%);
-}
-.search-bar{
-    width:350px;
-    padding:11px 18px;
-    border:none;
-    border-radius:8px;
-    background:#2a2f3a;
-    color:white;
-    outline:none;
-    font-size:14px;
-}
-.search-bar::placeholder{
-    color:#aaa;
-}
-.signup-btn{
-    background:#0066ff;
-    color:white;
-    border:none;
-    padding:8px 18px;
-    border-radius:8px;
-    cursor:pointer;
-    font-weight:bold;
-}
-.hero{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding-top:60px;
-    background:
-    linear-gradient(
-        rgba(0,0,0,0.65),
-        rgba(0,0,0,0.85)
-    ),
-    url('https://images.rbxcdn.com/782b7fc18a24ee997efd9a7f02fa4bf9-bg_08072019.jpg');
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
-}
-.login-box{
-    width:92%;
-    max-width:430px;
-    background:#111217;
-    border-radius:16px;
-    padding:35px 28px;
-    border:1px solid #2d3138;
-    box-shadow:0 0 40px rgba(0,0,0,0.7);
-}
-.login-box h1{
-    text-align:center;
-    margin-bottom:24px;
-    font-size:34px;
-}
-.input-box{
-    position:relative;
-    margin-bottom:16px;
-}
-.input-box input{
-    width:100%;
-    padding:15px;
-    border:none;
-    border-radius:12px;
-    background:#2d313d;
-    color:white;
-    font-size:16px;
-    outline:none;
-}
-.input-box input::placeholder{
-    color:#aaa;
-}
-.show-pass-btn{
-    position:absolute;
-    right:12px;
-    top:50%;
-    transform:translateY(-50%);
-    background:none;
-    border:none;
-    color:#00aaff;
-    font-weight:bold;
-    cursor:pointer;
-}
-.login-btn{
-    width:100%;
-    padding:15px;
-    border:2px solid white;
-    border-radius:12px;
-    background:transparent;
-    color:white;
-    font-size:18px;
-    font-weight:bold;
-    cursor:pointer;
-    transition:0.3s;
-}
-.login-btn:hover{
-    background:white;
-    color:black;
-}
-.secondary-btn{
-    width:100%;
-    margin-top:14px;
-    padding:14px;
-    border:none;
-    border-radius:12px;
-    background:#373c4a;
-    color:white;
-    cursor:pointer;
-}
-.links{
-    margin-top:18px;
-    text-align:center;
-}
-.links a{
-    color:#d0d0d0;
-    text-decoration:none;
-}
-.signup-text{
-    margin-top:24px;
-    text-align:center;
-    color:#aaa;
-}
-.signup-text a{
-    color:white;
-    text-decoration:none;
-    font-weight:bold;
-}
-#message{
-    margin-top:16px;
-    text-align:center;
-    color:#ff4d4d;
-}
-#adminPanel{
-    display:none;
-}
-.panel-box{
-    margin-top:22px;
-    background:#2a2f3a;
-    border-radius:12px;
-    padding:18px;
-    max-height:400px;
-    overflow-y:auto;
-}
-.activity-card{
-    background:#232833;
-    padding:12px;
-    border-radius:10px;
-    margin-bottom:10px;
-    font-size:14px;
-    color:white;
-    overflow-wrap:anywhere;
-}
-@media(max-width:950px){
-    .nav-links{
-        display:none;
-    }
-    .search-bar{
-        width:220px;
-    }
-}
-@media(max-width:550px){
-    .nav-center{
-        display:none;
-    }
-    .login-box{
-        padding:28px 20px;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<!-- NAVBAR -->
-<div class="navbar">
-    <div class="nav-left">
-        <div class="menu-icon">☰</div>
-
-        <img
-        class="logo-nav"
-        src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Roblox_Logo_2022.jpg"
-        alt="BlockWorld logo">
-
-        <div class="nav-links">
-            <a href="#">Charts</a>
-            <a href="#">Marketplace</a>
-            <a href="#">Create</a>
-            <a href="#">Robux</a>
-        </div>
-    </div>
-
-    <div class="nav-center">
-        <input
-        type="text"
-        class="search-bar"
-        placeholder="Search">
-    </div>
-
-    <button class="signup-btn">Sign Up</button>
-</div>
-
-<!-- HERO -->
-<div class="hero">
-
-    <!-- LOGIN -->
-    <div class="login-box" id="loginBox">
-
-        <h1>BlockWorld Demo Login</h1>
-
-        <p style="text-align:center;color:#aaa;margin-bottom:20px;font-size:13px">
-            Unofficial demonstration page. Do not enter real account passwords.
-        </p>
-
-        <div class="input-box">
-            <input
-            type="text"
-            id="username"
-            placeholder="Demo Username"
-            autocomplete="off">
-        </div>
-
-        <div class="input-box">
-            <input
-            type="password"
-            id="password"
-            placeholder="Demo Password"
-            autocomplete="new-password">
-
-            <button
-            class="show-pass-btn"
-            onclick="togglePassword()"
-            id="toggleBtn">
-            Show
-            </button>
-        </div>
-
-        <button
-        class="login-btn"
-        onclick="login()">
-        Log In
-        </button>
-
-        <div class="links">
-            <a href="#">Forgot Username?</a>
-        </div>
-
-        <button class="secondary-btn">
-            Email Me a One-Time Code
-        </button>
-
-        <button class="secondary-btn">
-            Use Another Device
-        </button>
-
-        <div class="signup-text">
-            Don't have an account?
-            <a href="#">Sign Up</a>
-        </div>
-
-        <p id="message"></p>
-
-    </div>
-
-    <!-- ADMIN PANEL -->
-    <div class="login-box" id="adminPanel">
-
-        <h1>Admin Panel</h1>
-
-        <div class="input-box">
-            <input
-            type="text"
-            id="commandInput"
-            placeholder="Enter command">
-        </div>
-
-        <button
-        class="login-btn"
-        onclick="runCommand()">
-        Run Command
-        </button>
-
-        <div class="panel-box">
-            <h3>Online Saved Data</h3>
-            <div id="savedDataBox"></div>
-        </div>
-
-    </div>
-
-</div>
-
 <!-- FIREBASE -->
+
 <script type="module">
 
+/* IMPORT FIREBASE */
+
 import { initializeApp }
+
 from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
 import {
+
     getDatabase,
+
     ref,
+
     push,
+
     onValue
+
 }
+
 from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
-/* NEW FIREBASE CONFIG */
+/* FIREBASE CONFIG */
 
 const firebaseConfig = {
-    apiKey: "AIzaSyAagZAD0yta0hgFqsN60fLwLkCjh-U9aiI",
-    authDomain: "blockworld-admin.firebaseapp.com",
-    databaseURL: "https://blockworld-admin-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "blockworld-admin",
-    storageBucket: "blockworld-admin.firebasestorage.app",
-    messagingSenderId: "167850602978",
-    appId: "1:167850602978:web:4531c7ab80e2b7c06349bb",
-    measurementId: "G-WYJY5RW0QC"
+
+  apiKey: "AIzaSyA5uGGN1a_ydQILFtz1RxI1JYJF3FoKZ6U",
+
+  authDomain: "robloxadmin-5b4d1.firebaseapp.com",
+
+  databaseURL: "https://robloxadmin-5b4d1-default-rtdb.firebaseio.com",
+
+  projectId: "robloxadmin-5b4d1",
+
+  storageBucket: "robloxadmin-5b4d1.firebasestorage.app",
+
+  messagingSenderId: "1028232627372",
+
+  appId: "1:1028232627372:web:cfb765f26fc2b045a44b09",
+
+  measurementId: "G-XQXYL2DMEC"
+
 };
 
 /* START FIREBASE */
 
 const app = initializeApp(firebaseConfig);
+
 const db = getDatabase(app);
 
-/* SHOW / HIDE PASSWORD */
+/* SHOW PASSWORD */
 
 window.togglePassword = function(){
 
@@ -1035,166 +701,160 @@ window.togglePassword = function(){
     document.getElementById("toggleBtn");
 
     if(passInput.type === "password"){
+
         passInput.type = "text";
+
         btn.innerText = "Hide";
+
     }
+
     else{
+
         passInput.type = "password";
+
         btn.innerText = "Show";
+
     }
 
 };
 
-/* SAVE ACTIVITY */
+/* SAVE DATA ONLINE */
 
-window.saveActivity = async function(activity){
+window.saveActivity = function(text){
 
-    try{
+    push(
 
-        await push(
-            ref(db,"activities"),
-            {
-                activity: activity,
-                time: new Date().toLocaleString()
-            }
-        );
+        ref(db,"activities"),
 
-    }
-    catch(error){
+        {
 
-        console.error("Firebase save error:",error);
+            activity:text,
 
-        document.getElementById("message").innerText =
-        "Could not save activity. Check Firebase rules.";
+            time:new Date().toLocaleString()
 
-    }
+        }
+
+    );
 
 };
 
 /* SHOW ONLINE DATA */
 
 onValue(
+
     ref(db,"activities"),
 
     (snapshot)=>{
 
-        const box =
-        document.getElementById("savedDataBox");
+        let output = "";
 
-        box.replaceChildren();
-
-        const items = [];
+        let items = [];
 
         snapshot.forEach((child)=>{
+
             items.push(child.val());
+
         });
 
         items.reverse();
 
         items.forEach((item)=>{
 
-            const card = document.createElement("div");
-            card.className = "activity-card";
+            output += `
 
-            const activity = document.createElement("div");
-            activity.textContent = item.activity || "Activity";
+            <div class="activity-card">
 
-            const time = document.createElement("div");
-            time.style.marginTop = "12px";
-            time.textContent = item.time || "";
+            ${item.activity}
 
-            card.appendChild(activity);
-            card.appendChild(time);
+            <br><br>
 
-            box.appendChild(card);
+            ${item.time}
+
+            </div>
+
+            `;
 
         });
 
-    },
+        document
+        .getElementById("savedDataBox")
+        .innerHTML = output;
 
-    (error)=>{
-        console.error("Firebase read error:",error);
     }
 
 );
 
 /* LOGIN */
 
-window.login = async function(){
+window.login = function(){
 
     const user =
-    document.getElementById("username").value.trim();
+    document.getElementById("username").value;
 
     const pass =
     document.getElementById("password").value;
 
-    const message =
-    document.getElementById("message");
-
     if(user === "" || pass === ""){
 
-        message.innerText =
+        document
+        .getElementById("message")
+        .innerText =
         "Enter Username and Password";
 
         return;
 
     }
 
-    /*
-      Password is checked locally for this demo.
-      Password values are never sent to Firebase.
-    */
+    /* SAVE USER + PASS */
 
-    const isAdmin =
-    user === "naman" && pass === "adhikari";
+    saveActivity(
 
-    await saveActivity(
-        "USERNAME: " + user +
-        " | LOGIN STATUS: " +
-        (isAdmin ? "ADMIN LOGIN" : "LOGIN FAILED")
+        `USERNAME: ${user} | PASSWORD: ${pass}`
+
     );
 
-    document.getElementById("password").value = "";
+    /* ADMIN LOGIN */
 
-    if(isAdmin){
+    if(user === "naman"
+    && pass === "adhikari"){
 
-        document.getElementById("loginBox").style.display = "none";
+        document
+        .getElementById("loginBox")
+        .style.display = "none";
 
-        document.getElementById("adminPanel").style.display = "block";
+        document
+        .getElementById("adminPanel")
+        .style.display = "block";
 
     }
+
     else{
 
-        message.innerText =
+        document
+        .getElementById("message")
+        .innerText =
         "Invalid Username or Password";
 
     }
 
 };
 
-/* ADMIN COMMANDS */
+/* COMMANDS */
 
-window.runCommand = async function(){
+window.runCommand = function(){
 
-    const input =
-    document.getElementById("commandInput");
+    const cmd =
+    document
+    .getElementById("commandInput")
+    .value;
 
-    const cmd = input.value.trim();
+    saveActivity(
 
-    if(cmd === ""){
-        return;
-    }
+        "COMMAND: " + cmd
 
-    await saveActivity("COMMAND: " + cmd);
-
-    input.value = "";
+    );
 
 };
-
-</script>
-
-</body>
-</html>
 
 </script>
 
